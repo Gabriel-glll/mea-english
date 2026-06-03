@@ -19,6 +19,9 @@ window.LESSONS = [
       { type:"text", eyebrow:"Introdução", title:"Comece imaginando",
         html:"Antes de qualquer palavra nova, vamos preparar o terreno. Aprender inglês começa na sua mente — na forma como você se imagina e no que você escolhe focar." },
 
+      { type:"image", src:"https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&q=70&auto=format&fit=crop",
+        alt:"Amanhecer tranquilo sobre montanhas e um rio", caption:"Respire fundo. Aprender também é um momento de calma." },
+
       { type:"bi", en:"Imagine yourself already talking.", pt:"Imagine-se já falando." },
 
       { type:"write", title:"Imagine-se ali, se comunicando. Escreva isso.",
@@ -44,6 +47,9 @@ window.LESSONS = [
       { type:"callout", variant:"warn", icon:"🌱", title:"Beware of seeds · Cuidado com as sementes",
         text:"Sementes de medo, sementes de dúvida. As “sementes” são as suas palavras e pensamentos — ou os de outras pessoas. Mantenha as portas da sua mente fechadas para tudo que tenta te limitar." },
 
+      { type:"image", src:"https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1200&q=70&auto=format&fit=crop",
+        alt:"Sementes e terra prontas para o plantio", caption:"As sementes que você planta na mente moldam o que cresce." },
+
       { type:"text", title:"Esses pensamentos não são o nosso alvo",
         html:"Existem três “sementes” que aparecem o tempo todo quando vamos aprender algo novo. <b>Toque em cada cartão</b> para ver como podemos transformá-las:" },
 
@@ -61,6 +67,9 @@ window.LESSONS = [
         text:"Reconhecer esses padrões de pensamento é o primeiro passo para quebrá-los. E só você pode fazer isso por você mesmo(a)." },
 
       // ---------- REFLECTION CLASS ----------
+      { type:"image", src:"https://images.unsplash.com/photo-1455390582262-044cdead277a?w=1200&q=70&auto=format&fit=crop",
+        alt:"Caneta escrevendo em um caderno", caption:"Escrever ajuda a enxergar — e a transformar — seus pensamentos." },
+
       { type:"write", title:"Class · Reflection — Aula · Reflexão",
         hint:"Diga algumas frases e palavras que vieram à sua mente ou que você já ouviu. Exemplos: “This is not for me / Isso não é pra mim” · “I am too old / Eu sou muito velho(a)”.",
         prompts:[
@@ -86,6 +95,9 @@ window.LESSONS = [
       { type:"text", eyebrow:"Cuidado com o que paralisa", title:"Beware of what paralyzes you",
         html:"Duas coisas costumam nos travar: a <b>incerteza / indecisão</b> e o <b>medo da crítica</b> (“o que vão pensar de mim?”). Veja como isso aparece no dia a dia:" },
 
+      { type:"image", src:"https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=1200&q=70&auto=format&fit=crop",
+        alt:"Pessoa se preparando para levantar peso na academia", caption:"A ação constrói confiança — especialmente nos dias em que bate a dúvida." },
+
       { type:"steps", title:"Exemplo prático: a academia", items:[
           { h:"A decisão", p:"“Eu decidi ir à academia 4 vezes por semana.” Uma meta clara e específica." },
           { h:"O despertar da dúvida", p:"Você acorda, está um pouco frio e os pensamentos começam: “Será que eu vou? Estou com uma leve dor de cabeça...”" },
@@ -99,6 +111,9 @@ window.LESSONS = [
       // ---------- LEI 2 ----------
       { type:"text", eyebrow:"Lei #2", title:"Alvo · Target",
         html:"<i>Law number two: Target.</i> Sua mente vai focar naquilo que ela enfatiza, pensa e presta mais atenção. É um princípio da neurociência: <b>aquilo em que você se concentra cresce e se fortalece.</b>" },
+
+      { type:"image", src:"https://images.unsplash.com/photo-1504192010706-dd7f569ee2be?w=1200&q=70&auto=format&fit=crop",
+        alt:"Um único ponto de luz brilhante no escuro", caption:"Aquilo em que você foca cresce e se fortalece. Onde está a sua atenção?" },
 
       { type:"steps", title:"Três forças que moldam o seu alvo", items:[
           { h:"Atenção", p:"Onde você direciona seu olhar mental (pensamento) determina suas ações." },
@@ -118,6 +133,9 @@ window.LESSONS = [
       // ---------- DICAS DE ESTUDO ----------
       { type:"text", eyebrow:"Dicas de estudo", title:"Técnicas comprovadas pela ciência",
         html:"Aplique estas técnicas para maximizar sua retenção e progresso. <b>Toque em cada uma</b> para abrir:" },
+
+      { type:"image", src:"https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=1200&q=70&auto=format&fit=crop",
+        alt:"Livros abertos e um caderno de anotações sobre a mesa", caption:"Pequenas técnicas de estudo, no seu ritmo, fazem uma grande diferença." },
 
       { type:"acc", items:[
           { num:"01", head:"Repetição Espaçada",
@@ -152,6 +170,9 @@ window.LESSONS = [
 
       { type:"bigquote", en:"You don't need confidence to start. You gain confidence by starting.",
         pt:"Você não precisa de confiança para começar — você ganha confiança começando." },
+
+      { type:"image", src:"https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=1200&q=70&auto=format&fit=crop",
+        alt:"Uma árvore forte e tranquila em um campo aberto", caption:"Da semente à árvore: tudo começa com constância." },
 
       { type:"text", title:"Você já deu o primeiro passo",
         html:"Cada passo que você dá, por menor que seja, te aproxima do seu objetivo. A jornada de mil milhas começa com um único passo — e você já deu esse passo ao estar aqui. 🌱" }

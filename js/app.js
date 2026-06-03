@@ -205,6 +205,12 @@
           ${b.html ? `<div class="b-text${b.lead ? " lead" : ""}">${b.html}</div>` : ""}
         </div>`;
 
+      case "image":
+        return `<div class="block"><figure class="lesson-figure">
+          <img src="${esc(b.src)}" alt="${esc(b.alt || "")}" loading="lazy">
+          ${b.caption ? `<figcaption>${esc(b.caption)}</figcaption>` : ""}
+        </figure></div>`;
+
       case "bi":
         return `<div class="block"><div class="bi">
           <div class="en">${esc(b.en)}</div><div class="pt">${esc(b.pt)}</div>
