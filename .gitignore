@@ -1,0 +1,6 @@
+# dev-only (servidor de preview local)
+serve.pl
+.claude/
+*.log
+.DS_Store
+Thumbs.db

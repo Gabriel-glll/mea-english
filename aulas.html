@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minhas aulas — MEA English</title>
+<meta name="description" content="Acesse suas aulas do MEA English.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="MEA English — início">
+      <img src="assets/logo-mea.svg" alt="MEA English">
+    </a>
+    <nav class="nav-actions">
+      <a href="index.html" class="btn btn-ghost">← Início</a>
+      <button class="btn btn-soft" id="logoutBtn" style="display:none">Sair</button>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== GATE DE SENHA ===== -->
+<main id="lockWrap">
+  <div class="wrap lock-wrap">
+    <form class="lock-card" id="lockForm" autocomplete="off">
+      <div class="lock-ico">🔑</div>
+      <h1>Sua área de aulas</h1>
+      <p>Digite a sua senha para entrar no seu espaço de aprendizado.</p>
+      <div class="field">
+        <input type="password" id="lockInput" placeholder="Sua senha" aria-label="Senha" autofocus>
+      </div>
+      <div class="lock-msg" id="lockMsg"></div>
+      <button type="submit" class="btn btn-primary btn-lg">Entrar →</button>
+      <p class="lock-hint">Cada aluno(a) tem a sua própria senha. Ainda não tem a sua? Fale com a sua professora. 🌱</p>
+    </form>
+  </div>
+</main>
+
+<!-- ===== APP (após senha) ===== -->
+<div id="appWrap" style="display:none">
+  <!-- visão em grade -->
+  <main id="gridView" class="aulas-grid-view">
+    <section class="aulas-head">
+      <div class="wrap">
+        <div class="welcome-bar">
+          <div>
+            <span class="eyebrow">Bem-vindo(a) de volta</span>
+            <h1 style="font-size:clamp(1.8rem,4vw,2.6rem);margin:0">Suas aulas</h1>
+            <p class="who">Continue de onde parou, <b id="studentName"></b>. Um passo de cada vez.</p>
+          </div>
+          <div class="progress-pill">
+            <span id="progressLabel">0 de 0 concluídas</span>
+            <span class="track"><span class="fill" id="progressFill"></span></span>
+          </div>
+        </div>
+        <div class="cards" id="cardsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- visão da aula -->
+  <main id="lessonView" class="lesson">
+    <div class="wrap"></div>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/logo-mea.svg" alt="MEA English" style="height:40px"></a>
+    <small>MEA English © 2026 · Aprenda no seu ritmo</small>
+  </div>
+</footer>
+
+<script src="js/lessons.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
